@@ -46,7 +46,7 @@ Serial communication from an external gesture device.
 -   **Limit checks** protect the arm from over-rotation.
 -   **startMotors()** initializes the arm into a safe starting pose.
 
-## 🛠 Hardware Required
+## Hardware Required
 
 -   Arduino board (Uno/Nano/ESP32)
 -   PCA9685 servo driver
@@ -67,10 +67,3 @@ Serial communication from an external gesture device.
 4.  Connect your gesture controller via Serial/Bluetooth.
 5.  Power the arm and start controlling through gestures!
 
-## Demo
-
-Add your demo GIFs or images here.
-
-## 📝 License
-
-MIT License (modify as needed).
