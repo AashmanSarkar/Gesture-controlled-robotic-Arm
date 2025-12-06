@@ -5,7 +5,7 @@ motors driven by the PCA9685 module and a stepper motor for base
 rotation. The arm responds to real-time gesture commands received via
 Serial communication from an external gesture device.
 
-## 🔧 Features
+## Features
 
 -   Real-time gesture-based control
 -   Smooth servo motion using PCA9685 driver
@@ -14,7 +14,7 @@ Serial communication from an external gesture device.
 -   Safe startup calibration sequence
 -   Configurable movement limits and speeds
 
-## 🧩 How It Works
+## How It Works
 
 1.  A gesture device sends specific characters over Serial.
 2.  The Arduino interprets each character.
@@ -22,7 +22,7 @@ Serial communication from an external gesture device.
 4.  Servo and stepper functions move each joint smoothly within safety
     limits.
 
-## 📡 Serial Gesture Commands
+## Serial Gesture Commands
 
   Gesture Command   Action
   ----------------- --------------------------------
@@ -39,7 +39,7 @@ Serial communication from an external gesture device.
   F                 Gripper Close
   f                 Gripper Open
 
-## 📁 Code Overview
+## Code Overview
 
 -   **HCPCA9685.Servo()** controls all servo joints.
 -   **Stepper pulses** rotate the base motor.
@@ -59,7 +59,7 @@ Serial communication from an external gesture device.
 -   Gesture controller (e.g., IMU glove)
 -   External power supply for servos
 
-## 🚀 Setup
+## Setup
 
 1.  Wire all servos to PCA9685.
 2.  Connect stepper driver to digital pins 4 and 5.
@@ -67,7 +67,7 @@ Serial communication from an external gesture device.
 4.  Connect your gesture controller via Serial/Bluetooth.
 5.  Power the arm and start controlling through gestures!
 
-## 📷 Demo
+## Demo
 
 Add your demo GIFs or images here.
 
